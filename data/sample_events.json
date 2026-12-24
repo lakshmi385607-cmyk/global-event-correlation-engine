@@ -1,0 +1,9 @@
+[
+  {"id": "e1", "timestamp": "2030-03-01T08:00:00Z", "title": "Naval blockade closes the Strait of Aldera", "body": "Military vessels halted oil tankers and commercial shipping through the strait.", "entities": ["Aldera", "oil", "shipping"], "severity": 0.9},
+  {"id": "e2", "timestamp": "2030-03-01T20:00:00Z", "title": "Oil futures jump after the Aldera strait closure", "body": "Crude futures rose as tankers were rerouted.", "entities": ["Aldera", "oil"], "severity": 0.7},
+  {"id": "e3", "timestamp": "2030-03-03T09:00:00Z", "title": "Shipping insurers raise premiums for the Aldera strait", "body": "Insurers cited blockade risk to oil tankers.", "entities": ["Aldera", "shipping", "insurance"], "severity": 0.6},
+  {"id": "e4", "timestamp": "2030-03-04T12:00:00Z", "title": "Fuel prices push inflation higher in Norvia", "body": "Import prices rose with crude oil costs.", "entities": ["Norvia", "oil"], "severity": 0.5},
+  {"id": "e5", "timestamp": "2030-03-05T10:00:00Z", "title": "Norvia bond yields climb on inflation data", "body": "Bond markets expect tighter policy from the central bank.", "entities": ["Norvia", "bonds"], "severity": 0.5},
+  {"id": "e6", "timestamp": "2030-03-20T10:00:00Z", "title": "Kestria holds presidential election", "body": "The election passed peacefully with record turnout.", "entities": ["Kestria"], "severity": 0.2},
+  {"id": "e7", "timestamp": "2030-03-21T15:00:00Z", "title": "Kestria stocks steady after the election", "body": "Equities were little changed after the presidential result.", "entities": ["Kestria", "equities"], "severity": 0.2}
+]
